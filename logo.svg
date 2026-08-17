@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <defs>
+    <!-- Glowing Filters -->
+    <filter id="glow-green" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    <filter id="glow-red" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    <!-- Gradients -->
+    <linearGradient id="red-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff0044" />
+      <stop offset="100%" stop-color="#99001a" />
+    </linearGradient>
+    <linearGradient id="green-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00ff66" />
+      <stop offset="100%" stop-color="#009933" />
+    </linearGradient>
+    <linearGradient id="metal-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2a2a2a" />
+      <stop offset="100%" stop-color="#0f0f0f" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background Shield Silhouette -->
+  <path d="M 250,20 L 410,70 L 410,240 C 410,340 330,410 250,450 C 170,410 90,340 90,240 L 90,70 Z" fill="url(#metal-dark)" stroke="#333333" stroke-width="6" />
+
+  <!-- Neon Green Left Aura -->
+  <path d="M 250,40 L 390,85 L 390,235 C 390,325 320,385 250,425" fill="none" stroke="#00ff66" stroke-width="5" filter="url(#glow-green)" opacity="0.9" />
+
+  <!-- Neon Red Right Aura -->
+  <path d="M 250,40 L 110,85 L 110,235 C 110,325 180,385 250,425" fill="none" stroke="#ff0033" stroke-width="5" filter="url(#glow-red)" opacity="0.9" />
+
+  <!-- Muscular Bull Beast Head & Horns -->
+  <!-- Left Horn (Green Glow) -->
+  <path d="M 210,130 Q 150,110 130,50 Q 170,70 220,110 Z" fill="#1a1a1a" stroke="#00ff66" stroke-width="4" filter="url(#glow-green)" />
+  <!-- Right Horn (Red Glow) -->
+  <path d="M 290,130 Q 350,110 370,50 Q 330,70 280,110 Z" fill="#1a1a1a" stroke="#ff0033" stroke-width="4" filter="url(#glow-red)" />
+
+  <!-- Kettlebell Top Arch -->
+  <path d="M 180,90 Q 250,55 320,90" fill="none" stroke="#555555" stroke-width="12" stroke-linecap="round" />
+
+  <!-- Beast Face Structure -->
+  <path d="M 250,120 L 290,160 L 310,210 L 290,260 L 250,280 L 210,260 L 190,210 L 210,160 Z" fill="#141414" stroke="#222222" stroke-width="4" />
+
+  <!-- Glowing Red Beast Eyes -->
+  <polygon points="215,185 240,195 220,200" fill="#ff0033" filter="url(#glow-red)" />
+  <polygon points="285,185 260,195 280,200" fill="#ff0033" filter="url(#glow-red)" />
+
+  <!-- Snout & Teeth -->
+  <path d="M 230,230 L 250,225 L 270,230 L 265,255 L 250,260 L 235,255 Z" fill="#080808" stroke="#ff0033" stroke-width="2" />
+  <!-- Fangs -->
+  <polygon points="238,230 242,242 245,230" fill="#ffffff" />
+  <polygon points="255,230 258,242 262,230" fill="#ffffff" />
+
+  <!-- Flexed Bicep Arm Outline Right -->
+  <path d="M 310,210 Q 370,200 380,250 Q 360,290 300,270" fill="none" stroke="#ff0033" stroke-width="6" filter="url(#glow-red)" />
+
+  <!-- Bicep Muscle Cut Left -->
+  <path d="M 190,210 Q 130,200 120,250 Q 140,290 200,270" fill="none" stroke="#00ff66" stroke-width="6" filter="url(#glow-green)" />
+
+  <!-- Banner Container for Text -->
+  <path d="M 100,320 L 400,320 L 380,420 L 120,420 Z" fill="#080808" stroke="#222" stroke-width="4" />
+
+  <!-- FREAK Text in Red -->
+  <text x="250" y="365" text-anchor="middle" font-family="'Oswald', sans-serif" font-weight="900" font-size="52" fill="url(#red-grad)" letter-spacing="6" stroke="#000" stroke-width="2" filter="url(#glow-red)">
+    FREAK
+  </text>
+
+  <!-- GYM Text in Neon Green -->
+  <text x="250" y="410" text-anchor="middle" font-family="'Oswald', sans-serif" font-weight="900" font-size="40" fill="url(#green-grad)" letter-spacing="8" stroke="#000" stroke-width="2" filter="url(#glow-green)">
+    GYM
+  </text>
+</svg>
