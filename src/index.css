@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Indie+Flower&family=Inter:wght@300;400;500;600;700;800;900&family=Oswald:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --brand-neon: #00ff66;
+  --brand-red: #ff0033;
+  --bg-deep-black: #000000;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #000000;
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6, .font-oswald {
+  font-family: 'Oswald', sans-serif;
+}
+
+.font-indie {
+  font-family: 'Indie Flower', cursive;
+}
+
+/* Color utility classes */
+.text-brand {
+  color: var(--brand-neon);
+}
+
+.bg-brand {
+  background-color: var(--brand-neon);
+}
+
+.border-brand {
+  border-color: var(--brand-neon);
+}
+
+/* Secondary Red Accents */
+.text-brand-red {
+  color: var(--brand-red);
+}
+
+.bg-brand-red {
+  background-color: var(--brand-red);
+}
+
+.border-brand-red {
+  border-color: var(--brand-red);
+}
+
+.hover-red:hover {
+  background-color: var(--brand-red) !important;
+  color: #ffffff !important;
+  border-color: var(--brand-red) !important;
+}
+
+/* Outline Text Effects */
+.text-outline {
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.2);
+}
+
+.text-outline-brand {
+  color: transparent;
+  -webkit-text-stroke: 2px #00ff66;
+}
+
+.marquee-container {
+  overflow: hidden;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+}
+
+.marquee-content {
+  display: flex;
+  animation: marquee 25s linear infinite;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.glass {
+  background: rgba(12, 12, 12, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-card {
+  background: rgba(10, 10, 10, 0.85);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(0, 255, 102, 0.15);
+}
+
+.grid-pattern {
+  background-image: radial-gradient(circle, rgba(0, 255, 102, 0.08) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000000;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #181818;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--brand-neon);
+}
